@@ -1,17 +1,23 @@
-# Indu 79 — Gestión de clientes (prototipo)
+# Indu 79 — Gestión de clientes
 
-## Probar
-Abrí `index.html` en un navegador moderno. Podés crear clientes, asignar límites de reseñas/publicaciones/campañas, actualizar avances, ver calendario por día/semana/mes, filtrar por semáforo y exportar los datos a JSON.
+## Funciones incluidas
+- Panel administrativo de clientes, planes y tareas.
+- Calendario dinámico en vistas día, semana y mes.
+- Seguimiento de reseñas, publicaciones y campañas con semáforo.
+- Guardado local en el navegador (localStorage).
+- Exportar todos los clientes como archivo JSON de respaldo.
+- Exportar una ficha individual desde el detalle del cliente.
+- Importar uno o varios clientes desde archivo JSON.
+- Detección de duplicados por ID o por nombre y WhatsApp; permite actualizar o dejar omitido.
 
-## Importante
-Esta versión inicial guarda los datos en `localStorage` del navegador. No es todavía una base persistente Firebase ni tiene autenticación: se trata del prototipo funcional de interfaz y flujo. No cargues datos sensibles todavía.
+## Transferir datos entre celular y computadora
+1. En el equipo donde cargaste los clientes, elegí “Exportar todos” o “Exportar este cliente”.
+2. Compartí el archivo JSON por WhatsApp, correo, Drive, cable u otro medio.
+3. En el dispositivo de destino, abrí el CRM y elegí “Importar clientes”.
+4. Seleccioná el JSON y decidí si querés actualizar los registros que ya existan.
 
-## Siguiente etapa: Firebase + Vercel
-1. Crear un proyecto Firebase.
-2. Activar Authentication (Email/Password) y crear un usuario administrador único.
-3. Crear Cloud Firestore.
-4. Configurar reglas para que solo el usuario autenticado autorizado lea/escriba los datos.
-5. Añadir SDK/config de Firebase al proyecto y reemplazar almacenamiento local por Firestore.
-6. Desplegar el sitio en Vercel.
+## Almacenamiento y límites
+Los datos se almacenan en el navegador de cada dispositivo. No hay sincronización automática entre teléfono y computadora: la transferencia se hace con exportación/importación de JSON. Recomendamos hacer backups periódicos. Esta edición no incorpora login ni Firebase.
 
-Nunca publicar claves privadas de service account en el frontend. La configuración web de Firebase y reglas seguras son necesarias para completar el despliegue.
+## Publicación
+Aplicación estática apta para desplegar en Vercel. El alojamiento y el dominio no sincronizan el almacenamiento local entre dispositivos.
