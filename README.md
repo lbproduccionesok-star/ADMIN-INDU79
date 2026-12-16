@@ -1,23 +1,16 @@
-# Indu 79 — Gestión de clientes
+# Indu 79 — Administración con Finanzas
 
-## Funciones incluidas
-- Panel administrativo de clientes, planes y tareas.
-- Calendario dinámico en vistas día, semana y mes.
-- Seguimiento de reseñas, publicaciones y campañas con semáforo.
-- Guardado local en el navegador (localStorage).
-- Exportar todos los clientes como archivo JSON de respaldo.
-- Exportar una ficha individual desde el detalle del cliente.
-- Importar uno o varios clientes desde archivo JSON.
-- Detección de duplicados por ID o por nombre y WhatsApp; permite actualizar o dejar omitido.
+Abrí `index.html` en el navegador.
 
-## Transferir datos entre celular y computadora
-1. En el equipo donde cargaste los clientes, elegí “Exportar todos” o “Exportar este cliente”.
-2. Compartí el archivo JSON por WhatsApp, correo, Drive, cable u otro medio.
-3. En el dispositivo de destino, abrí el CRM y elegí “Importar clientes”.
-4. Seleccioná el JSON y decidí si querés actualizar los registros que ya existan.
+## Finanzas
+- Botón separado **Finanzas** en el menú lateral.
+- Precio mensual editable en cada ficha de cliente.
+- Ingresos previstos: suma de los abonos mensuales cargados.
+- Gastos: registro por cliente, campaña, importe y fecha.
+- Ganancia neta e historial mensual.
+- Los datos se guardan localmente en el navegador.
 
-## Almacenamiento y límites
-Los datos se almacenan en el navegador de cada dispositivo. No hay sincronización automática entre teléfono y computadora: la transferencia se hace con exportación/importación de JSON. Recomendamos hacer backups periódicos. Esta edición no incorpora login ni Firebase.
+## Respaldo
+**Exportar todos** descarga un respaldo completo con clientes y movimientos financieros. La importación acepta el nuevo respaldo completo y también archivos JSON antiguos de clientes.
 
-## Publicación
-Aplicación estática apta para desplegar en Vercel. El alojamiento y el dominio no sincronizan el almacenamiento local entre dispositivos.
+Importante: los datos locales no se sincronizan automáticamente entre dispositivos. Exportá el respaldo completo antes de cambiar de navegador o dispositivo.
